@@ -1,0 +1,27 @@
+### IntelliJ IDEA ###
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+.kotlin
+
+# Carpetas de compilación
+target/
+build/
+
+# Archivos de configuración de IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Binarios Java
+*.class
+*.jar
+*.war
+
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
